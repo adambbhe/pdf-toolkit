@@ -1,0 +1,44 @@
+{
+  "name": "pdf-toolkit",
+  "version": "1.0.0",
+  "description": "Comprehensive PDF manipulation toolkit for OpenClaw - extract text/tables/images, create, merge, split, fill forms, add watermarks, and convert PDFs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "python3 scripts/pdf_handler.py pdf_info '{\"file_path\": \"test.pdf\"}'",
+    "install-deps": "pip install --break-system-packages pdfplumber PyPDF2 PyMuPDF reportlab pdfrw",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "pdf",
+    "openclaw",
+    "skill",
+    "pdf-extract",
+    "pdf-create",
+    "pdf-merge",
+    "pdf-split",
+    "pdf-form",
+    "pdf-watermark",
+    "pdf-convert"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "openclaw": {
+    "skill": true,
+    "category": "file-processing",
+    "permissions": [
+      "file:read",
+      "file:write",
+      "process:exec"
+    ]
+  }
+}
